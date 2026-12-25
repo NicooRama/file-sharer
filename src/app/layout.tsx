@@ -10,7 +10,6 @@ import {Header} from "@/src/core/components/Header/Header";
 
 const inter = Inter({subsets: ['latin']})
 
-
 export const metadata: Metadata = {}
 
 export default function RootLayout({
